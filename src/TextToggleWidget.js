@@ -19,6 +19,7 @@ function TextToggleWidget() {
       onChange={clientInput}
       placeholder='ნახე კონსოლი მნიშვნელობისთვის'
       />
+      <p> მიდინარე ტექსტია:<strong>{text}</strong></p>
     </div>
   );
 }
